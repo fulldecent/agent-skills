@@ -33,3 +33,5 @@ When `.agents/access-notes/<skill-name>.md` exists in the project, read it after
 | `FREESCOUT_BASE_URL` | access-scout |
 | `FREESCOUT_API_KEY` | access-scout |
 | `FREESCOUT_AGENT_USER_ID` | access-scout |
+| `WIREGUARD_CONF_FILE` | access-wireguard |
+| `WIREGUARD_NETNS` | access-wireguard |
