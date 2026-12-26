@@ -28,10 +28,12 @@ Pages custom domains via API: `POST /accounts/{CLOUDFLARE_ACCOUNT_ID}/pages/proj
 
 ## Pages preview names
 
-The Pages project name is the `pages.dev` identifier. Make that name from the site hostname by replacing each dot with a hyphen.
+The Pages project name is the `pages.dev` identifier. These two sites use these names:
 
 - `phor.net` uses project `phor-net`, which is `https://phor-net.pages.dev`
 - `blog.phor.net` uses project `blog-phor-net`, which is `https://blog-phor-net.pages.dev`
+
+For another hostname, replace each dot with a hyphen, then run `npx wrangler pages project list` and confirm that name is unused. `foo-bar.example.com` and `foo.bar-example.com` both become `foo-bar-example-com`.
 
 Claim the identifier locally with the CLI before the first deploy. Do not create the project from GitHub Actions. Do not connect the project to Git. A direct-upload project cannot attach Git later.
 
